@@ -14,8 +14,21 @@ To write a Python program that evaluates and prints the results of boolean and a
 7. Print the value of `c` with the label "c:".
 8. Print the value of `d` with the label "d:".
 
-## 💻 Program
-Add Code here
+## 💻 Program:
+```
+a = (11 == True)
+b = (5== False)
+c = True + 54
+d = False + 7
+print(f"a is",a)
+print(f"b is",b)
+print(f"c:",c)
+print(f"d:",d)
+```
 
-## Output
-## Result
+## Output :
+<img width="495" height="298" alt="image" src="https://github.com/user-attachments/assets/7db98563-ee6b-45c4-b266-8eb699cb07b7" />
+
+
+## Result :
+Thus, the Python program to evaluate boolean and arithmetic expressions using True and False was executed successfully.
